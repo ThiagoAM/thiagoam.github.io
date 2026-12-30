@@ -8,6 +8,7 @@ body{min-height:100vh}
 .topo nav a:hover,.rodape nav a:hover{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:5px}
 .topo nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:5px}
 @media(max-width:420px){.topo nav a{padding:0 6px;font-size:13.5px}.logo .marca{width:100px!important}}
+@media(max-width:480px){.topo{padding-top:12px}}
 
 /* ---------- abertura ---------- */
 .abertura{position:relative;min-height:max(620px,calc(100svh - 56px));display:grid}
