@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-mode="dark" data-ink="broto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<title>Privacidade · Hashrate</title>
+<meta name="description" content="O que a versão web do Hashrate guarda no seu navegador, quais serviços recebem pedidos de preço e o que não existe.">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="canonical" href="https://thiagoam.github.io/hashrate/privacidade/">
+<meta property="og:title" content="Privacidade · Hashrate">
+<meta property="og:description" content="O que a versão web do Hashrate guarda no seu navegador, quais serviços recebem pedidos de preço e o que não existe.">
+<meta property="og:image" content="https://thiagoam.github.io/hashrate/ativos/compartilhar.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../ativos/favicon-32.png">
+<link rel="apple-touch-icon" href="../ativos/apple-touch-icon.png">
+<link rel="stylesheet" href="../estilo/base.css">
+<link rel="stylesheet" href="../estilo/site.css">
+</head>
+<body>
+<a class="salto" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo">
+  <a class="logo" href="../" aria-label="Hashrate, início"><span id="logo"></span></a>
+  <nav aria-label="Principal">
+    <a href="../app/">Versão web</a>
+    <a href="../privacidade/" aria-current="page">Privacidade</a>
+    <a href="../suporte/">Suporte</a>
+  </nav>
+</header>
+<main id="conteudo" class="leitura">
+<h1>Privacidade</h1>
+<p class="data">Vale para a versão web do Hashrate, no endereço /hashrate/app/ deste site. Atualizada em 29 de dezembro de 2026.</p>
+<div class="aviso"><p>Este texto descreve a versão web. O app da App Store, na versão 3.2.0, continua com a <a href="../privacyPolicy/en/">política que já existe, em inglês</a>.</p></div>
+
+<h2>O que fica no seu navegador</h2>
+<ul>
+<li>Sua carteira: compras, vendas e recebimentos que você registra.</li>
+<li>Seus ajustes: tema, claro ou escuro, moeda e a opção de ocultar valores.</li>
+<li>Seus alertas, os ativos que você guarda e as máquinas que você cadastra.</li>
+</ul>
+<p>Tudo isso fica no armazenamento do navegador (localStorage), neste aparelho. As cópias de preços e da edição das histórias ficam no IndexedDB, só para abrir mais rápido e sem rede. Não há conta e a Owari Labs não tem um servidor que receba esses dados. Se você limpar os dados do site no navegador, eles somem. Exportar um arquivo e importá-lo em outro lugar é manual, e só acontece quando você pede.</p>
+
+<h2>O que o navegador pede a outros serviços</h2>
+<p>Para mostrar preços, o seu navegador consulta direto estes serviços públicos de cotação, sem passar por nós:</p>
+<div class="tabela"><table>
+<thead><tr><th>Serviço</th><th>Para quê</th></tr></thead>
+<tbody>
+<tr><td><code>api.coingecko.com</code></td><td>Preços, variações e históricos de cripto</td></tr>
+<tr><td><code>api.coinpaprika.com</code></td><td>Reserva para os preços</td></tr>
+<tr><td><code>api.exchange.coinbase.com</code></td><td>Reserva para preços e históricos</td></tr>
+<tr><td><code>api.frankfurter.dev</code></td><td>Câmbio entre dólar e real</td></tr>
+<tr><td><code>open.er-api.com</code></td><td>Reserva para o câmbio</td></tr>
+</tbody></table></div>
+<p>Esses serviços veem o endereço IP e o navegador de quem consulta, como qualquer site que se visita, e que o pedido vem deste site, porque o navegador informa a origem em pedidos entre sites. A página de onde você veio não é enviada. Cada serviço tem a própria política, e não temos controle sobre ela.</p>
+<p>O que vai nos pedidos: a lista das moedas do catálogo e o pedido de preço em reais. Os pedidos de histórico citam só as moedas que você tem ou abre. A quantidade, o preço pago e o resto da carteira não são enviados.</p>
+
+<h2>O que vem do próprio site</h2>
+<p>As histórias do Futuro e as manchetes são arquivos estáticos em <code>/hashrate/api/v3/</code>, e a fonte Big Shoulders e os desenhos também são servidos daqui. O site fica no GitHub Pages, e a hospedagem pode registrar o acesso como qualquer servidor web faz. Os arquivos não levam nada seu.</p>
+
+<h2>O que não existe</h2>
+<ul>
+<li>Cookies.</li>
+<li>Rastreadores, análise de uso e propaganda.</li>
+<li>Fontes ou scripts de outros sites.</li>
+<li>Conta, senha ou login.</li>
+</ul>
+
+<h2>Cópia para abrir sem rede</h2>
+<p>A versão web pode guardar no cache do navegador uma cópia das páginas e dos últimos dados lidos, para abrir quando não houver rede. Os preços guardados mostram a idade deles. Dado que não pôde ser lido aparece como ausente, nunca como zero.</p>
+
+<h2>Alertas</h2>
+<p>Na web, o alerta é conferido enquanto a página está aberta. Com ela fechada, nada é conferido e nada é enviado.</p>
+
+<h2>Dúvidas</h2>
+<p>Escreva para <a href="mailto:hello@owarilabs.com">hello@owarilabs.com</a>. Se este texto mudar, a data no alto muda junto.</p>
+</main>
+<footer class="rodape">
+  <p>Hashrate, da Owari Labs. Contato: <a class="text" href="mailto:hello@owarilabs.com">hello@owarilabs.com</a></p>
+  <nav aria-label="Rodapé"><a href="../">Início</a><a href="../app/">Versão web</a><a href="../privacidade/">Privacidade</a><a href="../suporte/">Suporte</a></nav>
+</footer>
+<script type="module" src="../js/inicio-leitura.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-mode="dark" data-ink="broto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.coingecko.com https://api.coinpaprika.com https://api.exchange.coinbase.com https://api.frankfurter.dev https://open.er-api.com; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<title>Hashrate</title>
+<meta name="description" content="Hashrate na web: sua carteira de cripto guardada só neste navegador, preços reais, máquinas de mineração e o futuro da IA.">
+<meta name="theme-color" content="#0b0b0c">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../ativos/favicon-32.png">
+<link rel="apple-touch-icon" href="../ativos/apple-touch-icon.png">
+<link rel="preload" href="../fontes/BigShoulders.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo/base.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="salto" href="#conteudo">Ir para o conteúdo</a>
+<div id="app">
+  <aside id="lateral" aria-label="Menu">
+    <a id="marca" href="#/carteira" aria-label="Hashrate, carteira"></a>
+    <nav id="nav-principal" aria-label="Principal"></nav>
+    <button class="slab" id="registrar-lateral" type="button">Registrar<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+    <nav id="nav-mais" aria-label="Mais"></nav>
+    <p id="lateral-nota" class="nota"></p>
+  </aside>
+  <button id="veu" type="button" aria-label="Fechar menu" hidden></button>
+  <div id="coluna">
+    <header id="topo">
+      <button id="abrir-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="lateral"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h10"/></svg></button>
+      <a id="topo-letreiro" href="#/carteira" aria-label="Hashrate, carteira"></a><span id="topo-titulo" class="sr"></span>
+      <button id="estado-precos" type="button" class="faixa-estado" hidden></button>
+    </header>
+    <main id="conteudo" tabindex="-1"></main>
+    <nav id="barra" aria-label="Principal"></nav>
+  </div>
+</div>
+<dialog id="folha" aria-labelledby="folha-titulo"></dialog>
+<div id="avisos" role="status" aria-live="polite"></div>
+<div id="anuncio" class="sr" role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px;font:16px/1.4 sans-serif">O Hashrate web precisa de JavaScript para guardar a carteira neste navegador e pedir os preços. A <a href="../">página de apresentação</a> funciona sem ele.</p></noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

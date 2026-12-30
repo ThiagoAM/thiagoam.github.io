@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-mode="dark" data-ink="broto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<title>Hashrate: carteira, mercado, mineração e o futuro da IA</title>
+<meta name="description" content="Acompanhe sua carteira de cripto, os preços, suas máquinas de mineração e as notícias do futuro da IA. A carteira fica no seu navegador, sem conta e sem rastreador.">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="canonical" href="https://thiagoam.github.io/hashrate/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hashrate">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Hashrate: carteira, mercado, mineração e o futuro da IA">
+<meta property="og:description" content="Sua carteira fica no navegador. Preços reais, máquinas e as notícias do futuro da IA.">
+<meta property="og:url" content="https://thiagoam.github.io/hashrate/">
+<meta property="og:image" content="https://thiagoam.github.io/hashrate/ativos/compartilhar.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="O letreiro Hashrate sobre o desenho de um robô em azul.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hashrate: carteira, mercado, mineração e o futuro da IA">
+<meta name="twitter:description" content="Sua carteira fica no navegador. Preços reais, máquinas e as notícias do futuro da IA.">
+<meta name="twitter:image" content="https://thiagoam.github.io/hashrate/ativos/compartilhar.png">
+<link rel="icon" type="image/png" sizes="32x32" href="ativos/favicon-32.png">
+<link rel="apple-touch-icon" href="ativos/apple-touch-icon.png">
+<link rel="preload" href="fontes/BigShoulders.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo/base.css">
+<link rel="stylesheet" href="estilo/site.css">
+</head>
+<body>
+<a class="salto" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo">
+  <a class="logo" href="./" aria-label="Hashrate, início"><span id="logo"></span></a>
+  <nav aria-label="Principal">
+    <a href="app/">Versão web</a>
+    <a href="privacidade/">Privacidade</a>
+    <a href="suporte/">Suporte</a>
+  </nav>
+</header>
+
+<main id="conteudo">
+  <section class="abertura" aria-labelledby="titulo">
+    <div class="cena">
+      <canvas id="cena" role="img" aria-label="O mesmo robô de frente, desenhado em verde. Atrás da viseira preta, um chip aceso espalha energia por trilhas finas."></canvas>
+      <div class="troca choice" id="troca" role="group" aria-label="Cena do Futuro">
+        <i></i>
+        <button type="button" data-i="0" aria-pressed="true">AGI</button>
+        <button type="button" data-i="1" aria-pressed="false">Robôs</button>
+        <button type="button" data-i="2" aria-pressed="false">Espaço</button>
+      </div>
+    </div>
+    <div class="folha" id="folha">
+      <h1 id="titulo" class="big">Cripto, mineração e o futuro da IA num só lugar</h1>
+      <p class="lead">A carteira fica no seu navegador. Os preços são reais. Não pede conta.</p>
+      <div class="caminhos">
+        <a class="slab" href="app/">Abrir a versão web</a>
+        <a class="slab quiet" id="loja" href="https://apps.apple.com/br/app/hashrate/id1589030959" rel="noopener">App na App Store</a>
+      </div>
+      <p class="nota" id="nota-loja">O app novo está chegando. A App Store ainda tem a versão atual, 3.2.0, com o visual antigo.</p>
+    </div>
+  </section>
+
+  <section class="faz" aria-labelledby="faz-t">
+    <h2 id="faz-t" class="big">O que o Hashrate faz</h2>
+
+    <article class="bloco">
+      <div class="texto">
+        <h3>Carteira</h3>
+        <p>Registre compras, vendas e recebimentos. O gráfico mostra o valor da carteira ao longo do tempo, com o preço real de cada momento.</p>
+        <p class="soft">Esconda os valores quando alguém estiver olhando. Exporte tudo num arquivo quando quiser.</p>
+      </div>
+      <div class="peca" aria-label="Exemplo da carteira, com dados inventados">
+        <p class="exemplo">Exemplo, dados inventados</p>
+        <p class="soma big" id="ex-soma"></p>
+        <p class="delta" id="ex-delta"></p>
+        <div class="grafico"><canvas id="ex-grafico" role="img" aria-label="Gráfico de exemplo: o valor da carteira sobe ao longo de um mês, com uma pequena queda no meio."></canvas></div>
+      </div>
+    </article>
+
+    <article class="bloco inverso">
+      <div class="texto">
+        <h3>Mercado</h3>
+        <p>Um mapa das moedas principais e uma lista com o preço de cada uma. Abra uma moeda para ver o gráfico e comparar com outra.</p>
+        <p class="soft">Ações ficam no app. Na web, o preço de cada moeda mostra de quando é.</p>
+      </div>
+      <div class="peca" aria-label="Exemplo do mapa de mercado, com dados inventados">
+        <p class="exemplo">Exemplo, dados inventados</p>
+        <div class="mapa" id="ex-mapa" role="img" aria-label="Mapa de exemplo: Bitcoin e Ethereum em queda leve, Solana e Dogecoin em alta."></div>
+        <ul class="linhas" id="ex-linhas"></ul>
+      </div>
+    </article>
+
+    <article class="bloco">
+      <div class="texto">
+        <h3>Alertas</h3>
+        <p>Diga o preço que importa e veja quanto falta. Na web, o alerta só vale com a página aberta. O app avisa com ele fechado.</p>
+      </div>
+      <div class="peca" aria-label="Exemplo de alertas, com dados inventados">
+        <p class="exemplo">Exemplo, dados inventados</p>
+        <div class="aim" style="--w:62%"><span class="t"><b>BTC</b><span>subir para R$ 300.000</span></span><span class="way"><i></i></span><span class="soft">Faltam 9,2%</span></div>
+        <div class="aim" style="--w:28%"><span class="t"><b>ETH</b><span>cair para R$ 7.500</span></span><span class="way"><i></i></span><span class="soft">Faltam 13,6%</span></div>
+      </div>
+    </article>
+
+    <article class="bloco inverso">
+      <div class="texto">
+        <h3>Máquinas</h3>
+        <p>Cadastre a potência e a tarifa de luz. A conta mostra quanto cada máquina rende e quanto sobra depois da energia.</p>
+        <p class="soft">Na web o cadastro é manual. A leitura automática das pools é do app.</p>
+      </div>
+      <div class="peca" aria-label="Exemplo da conta de uma máquina, com dados inventados">
+        <p class="exemplo">Exemplo, dados inventados</p>
+        <p class="maq"><b class="big">S21-01</b><span class="soft">Antminer S21 XP, 3.645 W</span></p>
+        <dl class="fatos">
+          <div><dt>Rende por dia</dt><dd>R$ 89,40</dd></div>
+          <div><dt>Luz, a R$ 0,65 por kWh</dt><dd class="down">−R$ 56,86</dd></div>
+          <div><dt>Sobra</dt><dd class="up">+R$ 32,54</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <article class="bloco">
+      <div class="texto">
+        <h3>Futuro</h3>
+        <p>AGI, robôs e espaço, em três cenas animadas, com as histórias que importam e a fonte de cada uma.</p>
+        <p class="soft">A primeira história de cada tema abre inteira de graça. As outras mostram o título, a chamada e a fonte, e o texto completo está no Pro do app.</p>
+        <button type="button" class="text" id="ver-cenas">Ver as cenas de novo</button>
+      </div>
+      <div class="peca cenas3" aria-label="As três cenas do Futuro">
+        <button type="button" data-i="0"><span>AGI</span><small>O chip atrás do visor</small></button>
+        <button type="button" data-i="1"><span>Robôs</span><small>Uma planta azul</small></button>
+        <button type="button" data-i="2"><span>Espaço</span><small>Satélites sobre a Terra</small></button>
+      </div>
+    </article>
+  </section>
+
+  <section class="temas" aria-labelledby="temas-t">
+    <h2 id="temas-t" class="big">Dez temas, claro e escuro</h2>
+    <p class="lead">Escolha o seu. A página muda agora, e o app web usa a mesma escolha.</p>
+    <div class="inks" id="inks" role="group" aria-label="Tema de cor"></div>
+    <div class="modo choice" id="modo" role="group" aria-label="Aparência">
+      <i></i>
+      <button type="button" data-v="dark" aria-pressed="false">Escuro</button>
+      <button type="button" data-v="light" aria-pressed="false">Claro</button>
+      <button type="button" data-v="auto" aria-pressed="false">Do sistema</button>
+    </div>
+  </section>
+
+  <section class="priv" aria-labelledby="priv-t">
+    <h2 id="priv-t" class="big">Privacidade</h2>
+    <ul>
+      <li>A carteira, os ajustes e os alertas ficam só no seu navegador.</li>
+      <li>Não há conta, cookie, rastreador nem análise de uso.</li>
+      <li>Para mostrar preços, o navegador consulta serviços públicos de cotação. A <a class="text" href="privacidade/">página de privacidade</a> diz quais.</li>
+    </ul>
+  </section>
+
+  <section class="vias" aria-labelledby="vias-t">
+    <h2 id="vias-t" class="big">Dois caminhos</h2>
+    <div class="duas">
+      <div class="via">
+        <h3>Na web</h3>
+        <p>Abre agora, sem instalar nada. Funciona no celular, no tablet e no computador, e pode ser instalada como app.</p>
+        <a class="slab" href="app/">Abrir a versão web</a>
+      </div>
+      <div class="via">
+        <h3>No iPhone</h3>
+        <p id="via-loja">O app novo está chegando. Até lá, a App Store tem a versão atual, 3.2.0, com o visual antigo.</p>
+        <a class="slab quiet" id="loja2" href="https://apps.apple.com/br/app/hashrate/id1589030959" rel="noopener">Ver a versão atual na App Store</a>
+      </div>
+    </div>
+  </section>
+  <noscript><p class="semjs">Sem JavaScript, a cena animada, os gráficos de exemplo e o seletor de temas não aparecem. Os textos e os links continuam aqui. A versão web do app precisa de JavaScript.</p></noscript>
+</main>
+
+<footer class="rodape">
+  <p>Hashrate, da Owari Labs. Contato: <a class="text" href="mailto:hello@owarilabs.com">hello@owarilabs.com</a></p>
+  <nav aria-label="Rodapé"><a href="app/">Versão web</a><a href="privacidade/">Privacidade</a><a href="suporte/">Suporte</a><a href="privacyPolicy/en/">Política do app da loja (inglês)</a></nav>
+</footer>
+<script type="module" src="js/inicio.js"></script>
+</body>
+</html>

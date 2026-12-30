@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "edition": "2026-12-28",
+ "generatedAt": "2026-12-29T22:59:37Z",
+ "files": {
+  "frontier": {
+   "path": "frontier-95c4abbe70f5059f59e587cc1081c8b8f51fac65f28b8013ad7e3443bbfe35b7.json",
+   "sha256": "95c4abbe70f5059f59e587cc1081c8b8f51fac65f28b8013ad7e3443bbfe35b7",
+   "bytes": 13511
+  },
+  "headlines": {
+   "path": "headlines-d306181e0f866b02b7825f1dc259c3a90d2fbcb020810389dee987ad1edb6d69.json",
+   "sha256": "d306181e0f866b02b7825f1dc259c3a90d2fbcb020810389dee987ad1edb6d69",
+   "bytes": 31
+  },
+  "hardware": {
+   "path": "hardware-c483de180fdf51f9f2169ef2159113b02842a44a104080da672845beecb7c6d5.json",
+   "sha256": "c483de180fdf51f9f2169ef2159113b02842a44a104080da672845beecb7c6d5",
+   "bytes": 11521
+  },
+  "mining": {
+   "path": "mining-8b4378db2b1a1a2e12a0de84684eb2f5f95d6cc3b068b915fa4429249c1524d5.json",
+   "sha256": "8b4378db2b1a1a2e12a0de84684eb2f5f95d6cc3b068b915fa4429249c1524d5",
+   "bytes": 4483
+  }
+ }
+}
