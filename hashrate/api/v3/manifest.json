@@ -1,17 +1,42 @@
 {
  "schema": 1,
- "edition": "2026-12-28",
- "generatedAt": "2026-12-29T22:59:37Z",
+ "edition": "2026-12-30",
+ "generatedAt": "2027-01-01T07:47:39Z",
  "files": {
   "frontier": {
-   "path": "frontier-95c4abbe70f5059f59e587cc1081c8b8f51fac65f28b8013ad7e3443bbfe35b7.json",
-   "sha256": "95c4abbe70f5059f59e587cc1081c8b8f51fac65f28b8013ad7e3443bbfe35b7",
-   "bytes": 13511
+   "path": "frontier-24aa38fa3a332f15d88f9a26b7b9a4eca7a205b29740dc7c3589c690022727af.json",
+   "sha256": "24aa38fa3a332f15d88f9a26b7b9a4eca7a205b29740dc7c3589c690022727af",
+   "bytes": 14678
+  },
+  "frontier.en": {
+   "path": "frontier-fd65d0b077ec2b1a47cadf01144600f1b64eb8eeb5d3ff41e800c8cafbee2a75.json",
+   "sha256": "fd65d0b077ec2b1a47cadf01144600f1b64eb8eeb5d3ff41e800c8cafbee2a75",
+   "bytes": 14276
+  },
+  "frontier.es": {
+   "path": "frontier-2e68929f2fc339dcba04e47967a31e7bc378febfda4bedfb047dcc33df105e2a.json",
+   "sha256": "2e68929f2fc339dcba04e47967a31e7bc378febfda4bedfb047dcc33df105e2a",
+   "bytes": 14893
+  },
+  "frontier.de": {
+   "path": "frontier-a1ad62ac6117d0016f39dcd47e7aa6c478be9d2dd8a48cda2f7f26679a1df2a9.json",
+   "sha256": "a1ad62ac6117d0016f39dcd47e7aa6c478be9d2dd8a48cda2f7f26679a1df2a9",
+   "bytes": 15410
+  },
+  "frontier.ja": {
+   "path": "frontier-9195a6eb778051d19819741d315cda2f51e667bb0a23cb3195d19b1f129137aa.json",
+   "sha256": "9195a6eb778051d19819741d315cda2f51e667bb0a23cb3195d19b1f129137aa",
+   "bytes": 16508
+  },
+  "frontier.zh-Hans": {
+   "path": "frontier-b5a8f4049ad6a9e32bef7a88d3702a09ad09e958ea95371fbd235c305dd67c3a.json",
+   "sha256": "b5a8f4049ad6a9e32bef7a88d3702a09ad09e958ea95371fbd235c305dd67c3a",
+   "bytes": 13522
   },
   "headlines": {
-   "path": "headlines-d306181e0f866b02b7825f1dc259c3a90d2fbcb020810389dee987ad1edb6d69.json",
-   "sha256": "d306181e0f866b02b7825f1dc259c3a90d2fbcb020810389dee987ad1edb6d69",
-   "bytes": 31
+   "path": "headlines-15eb1fbd430e82daaeee370fd842254a8474d161b6d27b9706c87af38c0cf722.json",
+   "sha256": "15eb1fbd430e82daaeee370fd842254a8474d161b6d27b9706c87af38c0cf722",
+   "bytes": 1864
   },
   "hardware": {
    "path": "hardware-c483de180fdf51f9f2169ef2159113b02842a44a104080da672845beecb7c6d5.json",
