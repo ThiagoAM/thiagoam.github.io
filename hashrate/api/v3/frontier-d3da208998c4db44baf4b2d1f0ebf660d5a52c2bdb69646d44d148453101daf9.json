@@ -2,6 +2,21 @@
  "schema": 1,
  "stories": [
   {
+   "id": "nasa-artemis3-sls-plataforma-39b",
+   "theme": "espaco",
+   "kind": "Teste",
+   "real": 4,
+   "day": "2026-12-30",
+   "date": "30 dez 2026",
+   "author": "NASA",
+   "title": "NASA leva o SLS da Artemis III à plataforma 39B",
+   "lead": "A NASA levou a configuração curta do SLS à plataforma 39B para um teste de abastecimento previsto para não antes de 6 de janeiro.",
+   "body": "Em 28 de dezembro, a NASA levou ao Centro Espacial Kennedy a configuração curta do SLS, formada pelo estágio central e dois propulsores sólidos. A agência prevê o teste de abastecimento para não antes de 6 de janeiro. As equipes vão carregar hidrogênio líquido e oxigênio líquido, verificar as conexões redesenhadas e ensaiar a contagem regressiva até T−30 segundos, sem ignição nem decolagem. A NASA diz que o teste avaliará o foguete, os sistemas de solo e os procedimentos de abastecimento sob condições próximas às de um lançamento.",
+   "next": "O teste ainda não ocorreu. A NASA não divulgou resultados sobre vazamentos nem sobre o desempenho das novas conexões. A página também não informa a data de lançamento da Artemis III.",
+   "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "free": true
+  },
+  {
    "id": "gemini4",
    "theme": "agi",
    "kind": "Incidente",
@@ -15,6 +30,21 @@
    "next": "A Google não informou quanto código saiu nem se os pesos dos modelos estavam incluídos. Também falta saber quem invadiu e como a credencial foi explorada.",
    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
    "free": true
+  },
+  {
+   "id": "gemini-criptoanalise",
+   "theme": "agi",
+   "kind": "Anúncio",
+   "real": 2,
+   "day": "2026-12-27",
+   "date": "27 dez 2026",
+   "author": "Google DeepMind",
+   "title": "Google DeepMind restringe uso do Gemini em criptoanálise",
+   "lead": "O Google DeepMind iniciou controles nos modelos Gemini Carbon e Neon para limitar usos que poderiam enfraquecer sistemas de criptografia comuns.",
+   "body": "Em 27 de dezembro, o Google DeepMind anunciou que começou a implantar controles nos modelos Gemini Carbon e Neon. A empresa pretende impedir que esses modelos ajudem a quebrar criptografia amplamente usada ou enfraqueçam a base matemática desses sistemas. Também vai explicitar a proibição desses usos na política do produto. O laboratório espera que os bloqueios afetem um conjunto restrito de pedidos, mas reconhece que os controles podem gerar recusas indevidas.",
+   "next": "A publicação não apresenta resultados de testes nem quantifica as recusas indevidas. O laboratório diz que ainda está ajustando os controles.",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "free": false
   },
   {
    "id": "eim",
@@ -44,7 +74,7 @@
    "body": "A SpaceX relata que o lançamento ocorreu em 21 de dezembro e o estágio superior retornou no dia 22. Recuperar o sistema completo é uma etapa para reduzir o custo de levar equipamentos à órbita.",
    "next": "Compare o intervalo entre voos do mesmo veículo, a massa entregue e o custo de recondicionamento. Recuperação e reuso frequente são marcos diferentes.",
    "url": "https://www.spacex.com/launches/starship-flight-16/",
-   "free": true
+   "free": false
   },
   {
    "id": "lab",

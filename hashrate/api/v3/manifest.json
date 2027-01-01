@@ -1,42 +1,42 @@
 {
  "schema": 1,
- "edition": "2026-12-30",
- "generatedAt": "2027-01-01T07:47:39Z",
+ "edition": "2026-12-31",
+ "generatedAt": "2027-01-01T07:49:09Z",
  "files": {
   "frontier": {
-   "path": "frontier-24aa38fa3a332f15d88f9a26b7b9a4eca7a205b29740dc7c3589c690022727af.json",
-   "sha256": "24aa38fa3a332f15d88f9a26b7b9a4eca7a205b29740dc7c3589c690022727af",
-   "bytes": 14678
+   "path": "frontier-d3da208998c4db44baf4b2d1f0ebf660d5a52c2bdb69646d44d148453101daf9.json",
+   "sha256": "d3da208998c4db44baf4b2d1f0ebf660d5a52c2bdb69646d44d148453101daf9",
+   "bytes": 15982
   },
   "frontier.en": {
-   "path": "frontier-fd65d0b077ec2b1a47cadf01144600f1b64eb8eeb5d3ff41e800c8cafbee2a75.json",
-   "sha256": "fd65d0b077ec2b1a47cadf01144600f1b64eb8eeb5d3ff41e800c8cafbee2a75",
-   "bytes": 14276
+   "path": "frontier-15acfb4e63861c915c635573c16160c7f3918ac0776aceca034db6847f2c289c.json",
+   "sha256": "15acfb4e63861c915c635573c16160c7f3918ac0776aceca034db6847f2c289c",
+   "bytes": 15438
   },
   "frontier.es": {
-   "path": "frontier-2e68929f2fc339dcba04e47967a31e7bc378febfda4bedfb047dcc33df105e2a.json",
-   "sha256": "2e68929f2fc339dcba04e47967a31e7bc378febfda4bedfb047dcc33df105e2a",
-   "bytes": 14893
+   "path": "frontier-32403cd6f8ef9121f6741b46336b29b5eacc754c713639779923bc520aae1d2b.json",
+   "sha256": "32403cd6f8ef9121f6741b46336b29b5eacc754c713639779923bc520aae1d2b",
+   "bytes": 16225
   },
   "frontier.de": {
-   "path": "frontier-a1ad62ac6117d0016f39dcd47e7aa6c478be9d2dd8a48cda2f7f26679a1df2a9.json",
-   "sha256": "a1ad62ac6117d0016f39dcd47e7aa6c478be9d2dd8a48cda2f7f26679a1df2a9",
-   "bytes": 15410
+   "path": "frontier-4f210b0d53cb42d143931deb6bc40d4513723cc9784350ce0e81f00014847abe.json",
+   "sha256": "4f210b0d53cb42d143931deb6bc40d4513723cc9784350ce0e81f00014847abe",
+   "bytes": 16684
   },
   "frontier.ja": {
-   "path": "frontier-9195a6eb778051d19819741d315cda2f51e667bb0a23cb3195d19b1f129137aa.json",
-   "sha256": "9195a6eb778051d19819741d315cda2f51e667bb0a23cb3195d19b1f129137aa",
-   "bytes": 16508
+   "path": "frontier-81bb8cfa41fcf331af89548d16edfb4f9be01fe8639c57daf9b24f8517aac31b.json",
+   "sha256": "81bb8cfa41fcf331af89548d16edfb4f9be01fe8639c57daf9b24f8517aac31b",
+   "bytes": 17894
   },
   "frontier.zh-Hans": {
-   "path": "frontier-b5a8f4049ad6a9e32bef7a88d3702a09ad09e958ea95371fbd235c305dd67c3a.json",
-   "sha256": "b5a8f4049ad6a9e32bef7a88d3702a09ad09e958ea95371fbd235c305dd67c3a",
-   "bytes": 13522
+   "path": "frontier-cb51e78c1febfd0f9ecb34cb309ae6529050d545cb55e612c1f0dfc2d2cd77bf.json",
+   "sha256": "cb51e78c1febfd0f9ecb34cb309ae6529050d545cb55e612c1f0dfc2d2cd77bf",
+   "bytes": 14604
   },
   "headlines": {
-   "path": "headlines-15eb1fbd430e82daaeee370fd842254a8474d161b6d27b9706c87af38c0cf722.json",
-   "sha256": "15eb1fbd430e82daaeee370fd842254a8474d161b6d27b9706c87af38c0cf722",
-   "bytes": 1864
+   "path": "headlines-34accaff328f95cfab11579f572df1573f1f4b3405403863af5284cff8766e5a.json",
+   "sha256": "34accaff328f95cfab11579f572df1573f1f4b3405403863af5284cff8766e5a",
+   "bytes": 3526
   },
   "hardware": {
    "path": "hardware-c483de180fdf51f9f2169ef2159113b02842a44a104080da672845beecb7c6d5.json",
