@@ -2,6 +2,36 @@
  "schema": 1,
  "stories": [
   {
+   "id": "nasa-artemis3-sls-plataforma-39b",
+   "theme": "espaco",
+   "kind": "测试",
+   "real": 4,
+   "day": "2026-12-30",
+   "date": "2026年12月30日",
+   "author": "NASA",
+   "title": "NASA将Artemis III的SLS短构型运至39B发射台",
+   "lead": "NASA将SLS短构型运至39B发射台，为最早于1月6日进行的加注测试做准备。",
+   "body": "12月28日，NASA将SLS短构型运至肯尼迪航天中心的39B发射台。该构型由芯级和两枚固体助推器组成。加注测试计划最早于1月6日进行。团队将装入液氢和液氧，检查重新设计的接口，并将倒计时演练至T−30秒，期间不点火也不发射。NASA表示，这项测试将评估火箭、地面系统和推进剂加注流程在接近发射的条件下的表现。",
+   "next": "测试尚未进行。NASA尚未公布泄漏情况或重新设计接口的表现结果。页面也没有说明Artemis III的发射日期。",
+   "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "free": true
+  },
+  {
+   "id": "nasa-lei-autorizacao-2027",
+   "theme": "espaco",
+   "kind": "法律",
+   "real": 4,
+   "day": "2026-12-30",
+   "date": "2026年12月30日",
+   "author": "NASA",
+   "title": "特朗普签署确立NASA 2027年方向的授权法案",
+   "lead": "这项两党法案授权NASA在2027财年的经费水平，并为其项目确立方向。",
+   "body": "NASA称，特朗普于12月30日签署了这项法律。法案授权该机构在2027财年的经费水平，并支持让宇航员重返月球等优先事项。法案将美国使用国际空间站的政策延长至2032年，同时保留向商业空间站过渡的可能性。法案还推动在2030年前部署月球表面反应堆的工作。",
+   "next": "NASA的公告没有详细说明资金分配或各项目的时间表。月球反应堆、登月任务以及空间站转向商业平台的进展仍需继续关注。",
+   "url": "https://www.nasa.gov/news-release/nasa/",
+   "free": false
+  },
+  {
    "id": "gemini4",
    "theme": "agi",
    "kind": "事件",
@@ -59,7 +89,7 @@
    "body": "SpaceX 称，发射在12月21日进行，上面级于22日返回。回收整套系统，是降低把设备送入轨道成本的一步。",
    "next": "请比较同一飞行器两次飞行的间隔、送入轨道的质量和翻新成本。完成回收与频繁复用是不同的里程碑。",
    "url": "https://www.spacex.com/launches/starship-flight-16/",
-   "free": true
+   "free": false
   },
   {
    "id": "lab",

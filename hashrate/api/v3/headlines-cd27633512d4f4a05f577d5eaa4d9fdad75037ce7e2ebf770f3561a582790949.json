@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "items": [
+  {
+   "id": "dfdce0165ba5",
+   "theme": "espaco",
+   "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+   "pt": "Trump sanciona lei bipartidária de autorização da NASA para 2026",
+   "source": "NASA",
+   "url": "https://www.nasa.gov/news-release/nasa/",
+   "published": "2027-01-01T03:02:03Z",
+   "about": []
+  },
+  {
+   "id": "5fa0e04f46ae",
+   "theme": "agi",
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "pt": "Virginia decreta estado de emergência diante do aumento de ataques cibernéticos com IA",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "published": "2026-12-31T20:56:54Z",
+   "about": []
+  },
+  {
+   "id": "58c9aaacdb16",
+   "theme": "agi",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "pt": "Anthropic confirma ataques cibernéticos frustrados em meio à invasão de sistemas de IA do Google",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "published": "2026-12-31T16:14:11Z",
+   "about": [
+    "GOOGL",
+    "ANT"
+   ]
+  }
+ ]
+}

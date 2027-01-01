@@ -2,6 +2,36 @@
  "schema": 1,
  "stories": [
   {
+   "id": "nasa-artemis3-sls-plataforma-39b",
+   "theme": "espaco",
+   "kind": "Teste",
+   "real": 4,
+   "day": "2026-12-30",
+   "date": "30 dez 2026",
+   "author": "NASA",
+   "title": "NASA leva o SLS da Artemis III à plataforma 39B",
+   "lead": "A NASA levou a configuração curta do SLS à plataforma 39B para um teste de abastecimento previsto para não antes de 6 de janeiro.",
+   "body": "Em 28 de dezembro, a NASA levou ao Centro Espacial Kennedy a configuração curta do SLS, formada pelo estágio central e dois propulsores sólidos. A agência prevê o teste de abastecimento para não antes de 6 de janeiro. As equipes vão carregar hidrogênio líquido e oxigênio líquido, verificar as conexões redesenhadas e ensaiar a contagem regressiva até T−30 segundos, sem ignição nem decolagem. A NASA diz que o teste avaliará o foguete, os sistemas de solo e os procedimentos de abastecimento sob condições próximas às de um lançamento.",
+   "next": "O teste ainda não ocorreu. A NASA não divulgou resultados sobre vazamentos nem sobre o desempenho das novas conexões. A página também não informa a data de lançamento da Artemis III.",
+   "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "free": true
+  },
+  {
+   "id": "nasa-lei-autorizacao-2027",
+   "theme": "espaco",
+   "kind": "Lei federal",
+   "real": 4,
+   "day": "2026-12-30",
+   "date": "30 dez 2026",
+   "author": "NASA",
+   "title": "Trump sanciona lei que orienta a NASA em 2027",
+   "lead": "A lei bipartidária autoriza níveis de financiamento para a NASA no ano fiscal de 2027 e define diretrizes para seus programas.",
+   "body": "A NASA informou que Donald Trump sancionou a lei em 30 de dezembro. O texto autoriza níveis de financiamento da agência no ano fiscal de 2027 e apoia prioridades como levar astronautas de volta à Lua. A lei estende a política dos EUA de uso da Estação Espacial Internacional até 2032, mantendo a possibilidade de transição para estações comerciais. Também impulsiona os esforços para instalar um reator na superfície lunar até 2030.",
+   "next": "O comunicado não detalha a divisão dos recursos nem o calendário de cada programa. A execução do reator lunar, das missões à Lua e da transição da estação para plataformas comerciais ainda precisa ser acompanhada.",
+   "url": "https://www.nasa.gov/news-release/nasa/",
+   "free": false
+  },
+  {
    "id": "gemini4",
    "theme": "agi",
    "kind": "Incidente",
@@ -59,7 +89,7 @@
    "body": "A SpaceX relata que o lançamento ocorreu em 21 de dezembro e o estágio superior retornou no dia 22. Recuperar o sistema completo é uma etapa para reduzir o custo de levar equipamentos à órbita.",
    "next": "Compare o intervalo entre voos do mesmo veículo, a massa entregue e o custo de recondicionamento. Recuperação e reuso frequente são marcos diferentes.",
    "url": "https://www.spacex.com/launches/starship-flight-16/",
-   "free": true
+   "free": false
   },
   {
    "id": "lab",
