@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "edition": "2027-01-01",
- "generatedAt": "2027-01-01T10:04:04Z",
+ "generatedAt": "2027-01-02T06:21:04Z",
  "files": {
   "frontier": {
    "path": "frontier-2b1c9eabe1e8a9101b496d750fa424554877032bef8bcf1ecc0f451ac11a2dac.json",
@@ -47,6 +47,11 @@
    "path": "mining-8b4378db2b1a1a2e12a0de84684eb2f5f95d6cc3b068b915fa4429249c1524d5.json",
    "sha256": "8b4378db2b1a1a2e12a0de84684eb2f5f95d6cc3b068b915fa4429249c1524d5",
    "bytes": 4483
+  },
+  "listings": {
+   "path": "listings-da0b78a36dc553f6648f903deaafbebd103463b873176c3a91d10b26597ae8af.json",
+   "sha256": "da0b78a36dc553f6648f903deaafbebd103463b873176c3a91d10b26597ae8af",
+   "bytes": 8027
   }
  }
 }

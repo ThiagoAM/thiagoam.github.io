@@ -1,0 +1,477 @@
+{
+ "schema": 1,
+ "items": [
+  {
+   "id": "XNAS:NVDA",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "issuer": "NVIDIA",
+   "venue": "NMS",
+   "exchange": "Nasdaq",
+   "aliases": [
+    "GeForce",
+    "CUDA"
+   ]
+  },
+  {
+   "id": "XNAS:ANT",
+   "ticker": "ANT",
+   "name": "Anthropic",
+   "issuer": "Anthropic",
+   "venue": "NMS",
+   "exchange": "Nasdaq",
+   "aliases": [
+    "Claude"
+   ],
+   "loose": [
+    "ANT",
+    "Claude"
+   ]
+  },
+  {
+   "id": "XNAS:SPCX",
+   "ticker": "SPCX",
+   "name": "SpaceX",
+   "issuer": "Space Exploration Technologies",
+   "venue": "NMS",
+   "exchange": "Nasdaq",
+   "aliases": [
+    "SpaceXAI",
+    "SpaceX AI",
+    "xAI",
+    "Grok",
+    "Starlink"
+   ]
+  },
+  {
+   "id": "XNAS:AAPL",
+   "ticker": "AAPL",
+   "name": "Apple",
+   "issuer": "Apple",
+   "venue": "NMS",
+   "exchange": "Nasdaq",
+   "aliases": [
+    "iPhone",
+    "Siri",
+    "アップル",
+    "애플",
+    "苹果",
+    "蘋果"
+   ]
+  },
+  {
+   "id": "XNAS:MU",
+   "ticker": "MU",
+   "name": "Micron",
+   "issuer": "Micron Technology",
+   "venue": "NMS",
+   "exchange": "Nasdaq",
+   "loose": [
+    "MU"
+   ]
+  },
+  {
+   "id": "XNAS:MSFT",
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "issuer": "Microsoft",
+   "venue": "NMS",
+   "exchange": "Nasdaq"
+  },
+  {
+   "id": "XNAS:GOOGL",
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "issuer": "Alphabet",
+   "venue": "NMS",
+   "exchange": "Nasdaq",
+   "aliases": [
+    "Google",
+    "DeepMind",
+    "Gemini"
+   ],
+   "loose": [
+    "Gemini"
+   ]
+  },
+  {
+   "id": "XKRX:005930",
+   "ticker": "005930",
+   "name": "Samsung",
+   "issuer": "Samsung Electronics",
+   "venue": "KSC",
+   "exchange": "Korea Exchange",
+   "aliases": [
+    "Galaxy AI",
+    "サムスン",
+    "삼성전자",
+    "삼성",
+    "三星"
+   ],
+   "source": "005930.KS",
+   "currency": "KRW",
+   "label": "SAMSUNG"
+  },
+  {
+   "id": "XNYS:TSM",
+   "ticker": "TSM",
+   "name": "TSMC",
+   "issuer": "Taiwan Semiconductor",
+   "venue": "NYQ",
+   "exchange": "NYSE"
+  },
+  {
+   "id": "XNAS:AMD",
+   "ticker": "AMD",
+   "name": "AMD",
+   "issuer": "Advanced Micro Devices",
+   "venue": "NMS",
+   "exchange": "Nasdaq"
+  },
+  {
+   "id": "XNAS:AMZN",
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "issuer": "Amazon",
+   "venue": "NMS",
+   "exchange": "Nasdaq",
+   "aliases": [
+    "AWS"
+   ]
+  },
+  {
+   "id": "XNAS:TSLA",
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "issuer": "Tesla",
+   "venue": "NMS",
+   "exchange": "Nasdaq"
+  },
+  {
+   "id": "XNAS:META",
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "issuer": "Meta Platforms",
+   "venue": "NMS",
+   "exchange": "Nasdaq",
+   "aliases": [
+    "Meta",
+    "Facebook"
+   ],
+   "loose": [
+    "META",
+    "Meta"
+   ]
+  },
+  {
+   "id": "XNAS:AVGO",
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "issuer": "Broadcom",
+   "venue": "NMS",
+   "exchange": "Nasdaq"
+  },
+  {
+   "id": "XNYS:ORCL",
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "issuer": "Oracle",
+   "venue": "NYQ",
+   "exchange": "NYSE",
+   "aliases": [
+    "Oracle Cloud"
+   ],
+   "loose": [
+    "Oracle"
+   ]
+  },
+  {
+   "id": "XNAS:PLTR",
+   "ticker": "PLTR",
+   "name": "Palantir",
+   "issuer": "Palantir",
+   "venue": "NMS",
+   "exchange": "Nasdaq"
+  },
+  {
+   "id": "XNAS:ARM",
+   "ticker": "ARM",
+   "name": "Arm Holdings",
+   "issuer": "Arm Holdings",
+   "venue": "NMS",
+   "exchange": "Nasdaq",
+   "aliases": [
+    "Arm"
+   ],
+   "loose": [
+    "ARM",
+    "Arm"
+   ]
+  },
+  {
+   "id": "XNAS:ASML",
+   "ticker": "ASML",
+   "name": "ASML",
+   "issuer": "ASML Holding",
+   "venue": "NMS",
+   "exchange": "Nasdaq"
+  },
+  {
+   "id": "XNAS:SKHY",
+   "ticker": "SKHY",
+   "name": "SK hynix",
+   "issuer": "SK hynix",
+   "venue": "NMS",
+   "exchange": "Nasdaq",
+   "aliases": [
+    "Hynix",
+    "SKハイニックス",
+    "SK하이닉스",
+    "海力士"
+   ]
+  },
+  {
+   "id": "XNAS:INTC",
+   "ticker": "INTC",
+   "name": "Intel",
+   "issuer": "Intel",
+   "venue": "NMS",
+   "exchange": "Nasdaq",
+   "aliases": [
+    "インテル",
+    "인텔",
+    "英特尔"
+   ]
+  },
+  {
+   "id": "XNAS:QCOM",
+   "ticker": "QCOM",
+   "name": "Qualcomm",
+   "issuer": "Qualcomm",
+   "venue": "NMS",
+   "exchange": "Nasdaq",
+   "aliases": [
+    "Snapdragon",
+    "クアルコム",
+    "퀄컴",
+    "高通"
+   ]
+  },
+  {
+   "id": "XNAS:MRVL",
+   "ticker": "MRVL",
+   "name": "Marvell",
+   "issuer": "Marvell Technology",
+   "venue": "NMS",
+   "exchange": "Nasdaq"
+  },
+  {
+   "id": "XNAS:AMAT",
+   "ticker": "AMAT",
+   "name": "Applied Materials",
+   "issuer": "Applied Materials",
+   "venue": "NMS",
+   "exchange": "Nasdaq"
+  },
+  {
+   "id": "XNAS:LRCX",
+   "ticker": "LRCX",
+   "name": "Lam Research",
+   "issuer": "Lam Research",
+   "venue": "NMS",
+   "exchange": "Nasdaq"
+  },
+  {
+   "id": "XNAS:SNDK",
+   "ticker": "SNDK",
+   "name": "Sandisk",
+   "issuer": "Sandisk",
+   "venue": "NMS",
+   "exchange": "Nasdaq"
+  },
+  {
+   "id": "XNAS:SMCI",
+   "ticker": "SMCI",
+   "name": "Supermicro",
+   "issuer": "Super Micro Computer",
+   "venue": "NMS",
+   "exchange": "Nasdaq",
+   "aliases": [
+    "Super Micro"
+   ],
+   "loose": [
+    "Super Micro"
+   ]
+  },
+  {
+   "id": "XNAS:CRWV",
+   "ticker": "CRWV",
+   "name": "CoreWeave",
+   "issuer": "CoreWeave",
+   "venue": "NMS",
+   "exchange": "Nasdaq"
+  },
+  {
+   "id": "XNYS:DELL",
+   "ticker": "DELL",
+   "name": "Dell",
+   "issuer": "Dell Technologies",
+   "venue": "NYQ",
+   "exchange": "NYSE",
+   "loose": [
+    "DELL",
+    "Dell"
+   ]
+  },
+  {
+   "id": "XNYS:ANET",
+   "ticker": "ANET",
+   "name": "Arista",
+   "issuer": "Arista Networks",
+   "venue": "NYQ",
+   "exchange": "NYSE"
+  },
+  {
+   "id": "XNYS:VRT",
+   "ticker": "VRT",
+   "name": "Vertiv",
+   "issuer": "Vertiv",
+   "venue": "NYQ",
+   "exchange": "NYSE"
+  },
+  {
+   "id": "XNYS:GEV",
+   "ticker": "GEV",
+   "name": "GE Vernova",
+   "issuer": "GE Vernova",
+   "venue": "NYQ",
+   "exchange": "NYSE"
+  },
+  {
+   "id": "XNYS:BABA",
+   "ticker": "BABA",
+   "name": "Alibaba",
+   "issuer": "Alibaba",
+   "venue": "NYQ",
+   "exchange": "NYSE",
+   "aliases": [
+    "Qwen",
+    "アリババ",
+    "알리바바",
+    "阿里巴巴"
+   ],
+   "loose": [
+    "BABA"
+   ]
+  },
+  {
+   "id": "XNAS:BIDU",
+   "ticker": "BIDU",
+   "name": "Baidu",
+   "issuer": "Baidu",
+   "venue": "NMS",
+   "exchange": "Nasdaq",
+   "aliases": [
+    "Ernie",
+    "百度",
+    "バイドゥ",
+    "바이두"
+   ],
+   "loose": [
+    "Ernie"
+   ]
+  },
+  {
+   "id": "XNAS:ISRG",
+   "ticker": "ISRG",
+   "name": "Intuitive Surgical",
+   "issuer": "Intuitive Surgical",
+   "venue": "NMS",
+   "exchange": "Nasdaq",
+   "aliases": [
+    "da Vinci"
+   ],
+   "loose": [
+    "da Vinci"
+   ]
+  },
+  {
+   "id": "XNAS:RKLB",
+   "ticker": "RKLB",
+   "name": "Rocket Lab",
+   "issuer": "Rocket Lab",
+   "venue": "NMS",
+   "exchange": "Nasdaq"
+  },
+  {
+   "id": "XNAS:MARA",
+   "ticker": "MARA",
+   "name": "MARA Holdings",
+   "issuer": "MARA Holdings",
+   "venue": "NCM",
+   "exchange": "Nasdaq",
+   "aliases": [
+    "Marathon Digital"
+   ],
+   "loose": [
+    "MARA"
+   ]
+  },
+  {
+   "id": "XNAS:RIOT",
+   "ticker": "RIOT",
+   "name": "Riot Platforms",
+   "issuer": "Riot Platforms",
+   "venue": "NCM",
+   "exchange": "Nasdaq",
+   "loose": [
+    "RIOT"
+   ]
+  },
+  {
+   "id": "XNAS:CLSK",
+   "ticker": "CLSK",
+   "name": "CleanSpark",
+   "issuer": "CleanSpark",
+   "venue": "NCM",
+   "exchange": "Nasdaq"
+  },
+  {
+   "id": "XNAS:IREN",
+   "ticker": "IREN",
+   "name": "IREN",
+   "issuer": "IREN",
+   "venue": "NMS",
+   "exchange": "Nasdaq",
+   "aliases": [
+    "Iris Energy"
+   ]
+  },
+  {
+   "id": "XNAS:CORZ",
+   "ticker": "CORZ",
+   "name": "Core Scientific",
+   "issuer": "Core Scientific",
+   "venue": "NMS",
+   "exchange": "Nasdaq"
+  },
+  {
+   "id": "XNAS:SMH",
+   "ticker": "SMH",
+   "name": "VanEck Semiconductor ETF",
+   "issuer": "VanEck Semiconductor",
+   "venue": "NGM",
+   "exchange": "Nasdaq",
+   "fund": true
+  },
+  {
+   "id": "XNAS:AIQ",
+   "ticker": "AIQ",
+   "name": "Global X AI & Technology ETF",
+   "issuer": "Global X Artificial Intelligence",
+   "venue": "NGM",
+   "exchange": "Nasdaq",
+   "fund": true
+  }
+ ]
+}
