@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "items": [
+  {
+   "id": "f463bf16a5c7",
+   "theme": "mercado",
+   "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+   "pt": "PeckShield diz que perdas com hacks de cripto caíram 25% para US$ 206 milhões em dezembro",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says",
+   "published": "2027-01-02T08:51:00Z",
+   "about": []
+  },
+  {
+   "id": "667894e4f15c",
+   "theme": "agi",
+   "title": "China proposes AI law requiring companies to keep systems under control",
+   "pt": "China propõe lei de IA que exige que empresas mantenham sistemas sob controle",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control",
+   "published": "2027-01-02T07:31:00Z",
+   "about": []
+  },
+  {
+   "id": "84992e71ae9f",
+   "theme": "agi",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "pt": "Anthropic diz ter enviado sem querer títulos de chats e dados de localização a terceiros",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "published": "2027-01-01T16:56:47Z",
+   "about": [
+    "ANT"
+   ]
+  },
+  {
+   "id": "11c38d95ae14",
+   "theme": "agi",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "pt": "Agentes de IA da ProjectDiscovery colocam código para roubar credenciais nos templates do Nuclei",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "published": "2027-01-01T11:20:28Z",
+   "about": []
+  },
+  {
+   "id": "15f472d9f0ca",
+   "theme": "espaco",
+   "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
+   "pt": "Astronautas concluem reparo da refrigeração da ISS na terceira de três caminhadas espaciais",
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
+   "published": "2026-12-29T11:00:00Z",
+   "about": []
+  },
+  {
+   "id": "e70dbe91fba8",
+   "theme": "agi",
+   "title": "AI agents helped researchers beat human competitors in top cosmology contest",
+   "pt": "Agentes de IA ajudaram pesquisadores a superar concorrentes humanos em competição de cosmologia",
+   "source": "Space.com",
+   "url": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest",
+   "published": "2026-12-28T13:00:00Z",
+   "about": []
+  },
+  {
+   "id": "31fa71f40db0",
+   "theme": "espaco",
+   "title": "Six radar satellites join Italy’s IRIDE",
+   "pt": "Vega-C leva seis satélites-radar da IRIDE à órbita",
+   "source": "ESA",
+   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+   "published": "2026-12-28T12:30:00Z",
+   "about": []
+  },
+  {
+   "id": "df60ec761703",
+   "theme": "robos",
+   "title": "Finding tiny lung tumors is just the beginning for Intuitive’s Ion robot",
+   "pt": "Encontrar tumores pulmonares pequenos é só o começo para o robô Ion da Intuitive",
+   "source": "The Robot Report",
+   "url": "https://www.therobotreport.com/finding-tiny-lung-tumors-just-the-beginning-for-intuitives-ion-robot/",
+   "published": "2026-12-23T20:26:49Z",
+   "about": []
+  }
+ ]
+}
